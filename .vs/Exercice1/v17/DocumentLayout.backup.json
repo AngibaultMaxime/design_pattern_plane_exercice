@@ -1,0 +1,499 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|c:\\users\\lenovo\\desktop\\exercice2_v3\\exercice1\\exercice1\\vehiculefactory\\vehicule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\vehiculefactory\\vehicule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\memento\\memento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\memento\\memento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\memento\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\memento\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\vol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\vol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\modeatterrissagestate\\modeatterrissage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\modeatterrissagestate\\modeatterrissage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\modeatterrissagestate\\modeatterrissageoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\modeatterrissagestate\\modeatterrissageoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\modeatterrissagestate\\modeatterrissageon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\modeatterrissagestate\\modeatterrissageon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\vehiculefactory\\vehiculefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\vehiculefactory\\vehiculefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\avionbuilder\\avionbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\avionbuilder\\avionbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\moteurstate\\imoteurstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\moteurstate\\imoteurstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\modeatterrissagestate\\imodeatterrissagestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\modeatterrissagestate\\imodeatterrissagestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\helicopterebuilder\\helicopterebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\helicopterebuilder\\helicopterebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\moteurstate\\moteuron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\moteurstate\\moteuron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\moteurstate\\moteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\moteurstate\\moteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\moteurstate\\moteuroff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\moteurstate\\moteuroff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\meteo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\meteo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\nomville.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\nomville.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\helicopterebuilder\\ihelicopterebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\helicopterebuilder\\ihelicopterebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\avionbuilder\\iavionbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\avionbuilder\\iavionbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\helicopterebuilder\\helicoptere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\helicopterebuilder\\helicoptere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\avionbuilder\\avion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\avionbuilder\\avion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\avionbuilder\\avionengineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\avionbuilder\\avionengineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\helicopterebuilder\\helicoptereengineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\helicopterebuilder\\helicoptereengineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\ville.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\ville.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\exercice1\\tempsmeteo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4003FF9-8B5B-4B8C-87E5-172CCED8D1D3}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\tempsmeteo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vehicule.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\VehiculeFactory\\Vehicule.cs",
+              "RelativeDocumentMoniker": "Exercice1\\VehiculeFactory\\Vehicule.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\VehiculeFactory\\Vehicule.cs",
+              "RelativeToolTip": "Exercice1\\VehiculeFactory\\Vehicule.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAQwCUBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T15:15:53.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Exercice1\\ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ClassDiagram1.cd",
+              "RelativeToolTip": "Exercice1\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-05-16T14:21:39.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ModeAtterrissage.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\ModeAtterrissage.cs",
+              "RelativeDocumentMoniker": "Exercice1\\ModeAtterrissageState\\ModeAtterrissage.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\ModeAtterrissage.cs",
+              "RelativeToolTip": "Exercice1\\ModeAtterrissageState\\ModeAtterrissage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T19:01:22.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ModeAtterrissageOn.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\ModeAtterrissageOn.cs",
+              "RelativeDocumentMoniker": "Exercice1\\ModeAtterrissageState\\ModeAtterrissageOn.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\ModeAtterrissageOn.cs",
+              "RelativeToolTip": "Exercice1\\ModeAtterrissageState\\ModeAtterrissageOn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T19:00:49.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vol.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Vol.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Vol.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Vol.cs",
+              "RelativeToolTip": "Exercice1\\Vol.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAADwvwgBAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T15:13:51.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Menu.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Menu.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Menu.cs",
+              "RelativeToolTip": "Exercice1\\Menu.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwDMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T16:24:39.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "History.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Memento\\History.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Memento\\History.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Memento\\History.cs",
+              "RelativeToolTip": "Exercice1\\Memento\\History.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T16:13:52.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModeAtterrissageOff.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\ModeAtterrissageOff.cs",
+              "RelativeDocumentMoniker": "Exercice1\\ModeAtterrissageState\\ModeAtterrissageOff.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\ModeAtterrissageOff.cs",
+              "RelativeToolTip": "Exercice1\\ModeAtterrissageState\\ModeAtterrissageOff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T19:01:02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Program.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Program.cs",
+              "RelativeToolTip": "Exercice1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T15:23:07.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Memento.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Memento\\Memento.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Memento\\Memento.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Memento\\Memento.cs",
+              "RelativeToolTip": "Exercice1\\Memento\\Memento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T16:11:48.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IMoteurState.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\IMoteurState.cs",
+              "RelativeDocumentMoniker": "Exercice1\\MoteurState\\IMoteurState.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\IMoteurState.cs",
+              "RelativeToolTip": "Exercice1\\MoteurState\\IMoteurState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T17:34:14.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IModeAtterrissageState.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\IModeAtterrissageState.cs",
+              "RelativeDocumentMoniker": "Exercice1\\ModeAtterrissageState\\IModeAtterrissageState.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\ModeAtterrissageState\\IModeAtterrissageState.cs",
+              "RelativeToolTip": "Exercice1\\ModeAtterrissageState\\IModeAtterrissageState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T19:00:24.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VehiculeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\VehiculeFactory\\VehiculeFactory.cs",
+              "RelativeDocumentMoniker": "Exercice1\\VehiculeFactory\\VehiculeFactory.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\VehiculeFactory\\VehiculeFactory.cs",
+              "RelativeToolTip": "Exercice1\\VehiculeFactory\\VehiculeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T02:03:22.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AvionBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\AvionBuilder.cs",
+              "RelativeDocumentMoniker": "Exercice1\\AvionBuilder\\AvionBuilder.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\AvionBuilder.cs",
+              "RelativeToolTip": "Exercice1\\AvionBuilder\\AvionBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T14:37:26.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HelicoptereBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\HelicoptereBuilder.cs",
+              "RelativeDocumentMoniker": "Exercice1\\HelicoptereBuilder\\HelicoptereBuilder.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\HelicoptereBuilder.cs",
+              "RelativeToolTip": "Exercice1\\HelicoptereBuilder\\HelicoptereBuilder.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T16:18:04.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MoteurOff.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\MoteurOff.cs",
+              "RelativeDocumentMoniker": "Exercice1\\MoteurState\\MoteurOff.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\MoteurOff.cs",
+              "RelativeToolTip": "Exercice1\\MoteurState\\MoteurOff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T17:42:18.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Moteur.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\Moteur.cs",
+              "RelativeDocumentMoniker": "Exercice1\\MoteurState\\Moteur.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\Moteur.cs",
+              "RelativeToolTip": "Exercice1\\MoteurState\\Moteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T17:38:17.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MoteurOn.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\MoteurOn.cs",
+              "RelativeDocumentMoniker": "Exercice1\\MoteurState\\MoteurOn.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\MoteurState\\MoteurOn.cs",
+              "RelativeToolTip": "Exercice1\\MoteurState\\MoteurOn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T17:42:07.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Helicoptere.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\Helicoptere.cs",
+              "RelativeDocumentMoniker": "Exercice1\\HelicoptereBuilder\\Helicoptere.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\Helicoptere.cs",
+              "RelativeToolTip": "Exercice1\\HelicoptereBuilder\\Helicoptere.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T02:21:16.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Avion.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\Avion.cs",
+              "RelativeDocumentMoniker": "Exercice1\\AvionBuilder\\Avion.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\Avion.cs",
+              "RelativeToolTip": "Exercice1\\AvionBuilder\\Avion.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T02:21:13.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAvionBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\IAvionBuilder.cs",
+              "RelativeDocumentMoniker": "Exercice1\\AvionBuilder\\IAvionBuilder.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\IAvionBuilder.cs",
+              "RelativeToolTip": "Exercice1\\AvionBuilder\\IAvionBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T14:19:43.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IHelicoptereBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\IHelicoptereBuilder.cs",
+              "RelativeDocumentMoniker": "Exercice1\\HelicoptereBuilder\\IHelicoptereBuilder.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\IHelicoptereBuilder.cs",
+              "RelativeToolTip": "Exercice1\\HelicoptereBuilder\\IHelicoptereBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T16:12:10.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NomVille.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\NomVille.cs",
+              "RelativeDocumentMoniker": "Exercice1\\NomVille.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\NomVille.cs",
+              "RelativeToolTip": "Exercice1\\NomVille.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T02:21:19.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AvionEngineer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\AvionEngineer.cs",
+              "RelativeDocumentMoniker": "Exercice1\\AvionBuilder\\AvionEngineer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\AvionBuilder\\AvionEngineer.cs",
+              "RelativeToolTip": "Exercice1\\AvionBuilder\\AvionEngineer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T15:58:42.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Meteo.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Meteo.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Meteo.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Meteo.cs",
+              "RelativeToolTip": "Exercice1\\Meteo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T15:27:38.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HelicoptereEngineer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\HelicoptereEngineer.cs",
+              "RelativeDocumentMoniker": "Exercice1\\HelicoptereBuilder\\HelicoptereEngineer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\HelicoptereBuilder\\HelicoptereEngineer.cs",
+              "RelativeToolTip": "Exercice1\\HelicoptereBuilder\\HelicoptereEngineer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T16:21:41.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TempsMeteo.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\TempsMeteo.cs",
+              "RelativeDocumentMoniker": "Exercice1\\TempsMeteo.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\TempsMeteo.cs",
+              "RelativeToolTip": "Exercice1\\TempsMeteo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T02:21:23.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Ville.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Ville.cs",
+              "RelativeDocumentMoniker": "Exercice1\\Ville.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Exercice2_v3\\Exercice1\\Exercice1\\Ville.cs",
+              "RelativeToolTip": "Exercice1\\Ville.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T02:21:34.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
